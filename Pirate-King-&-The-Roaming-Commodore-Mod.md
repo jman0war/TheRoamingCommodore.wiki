@@ -241,12 +241,12 @@ The unit of money is Bronze.
 ----------------
 
 ### Links & Resources ###
-* [Pirate King Official Instructions PDF](https://1drv.ms/b/s!An4TIiBt2x9fmQjkEbykdYYdlkJG?e=BA4dw9)
 * [New Game Board / Map - 30mb PDF](https://1drv.ms/b/s!An4TIiBt2x9fmQmwyKGpTIhL_EHh?e=LrdRId)
 * [New Dock Cards PDF](https://1drv.ms/b/s!An4TIiBt2x9fmQpKjSSx5o8M-6de?e=2hXC40)
 * [Colorful Flags PDF](https://1drv.ms/b/s!An4TIiBt2x9fmQt54ubjbJ79fXd-?e=HQDkTd)
 * [Commodore 2D Ship - PDF](https://1drv.ms/b/s!An4TIiBt2x9fmQzU5U3bzdMAST6j?e=yoGkkk)
 * [Diecast Miniature Ships - external site](https://www.peterpig.co.uk/pirateships.html)
+* [Pirate King Official Instructions PDF](https://1drv.ms/b/s!An4TIiBt2x9fmQjkEbykdYYdlkJG?e=BA4dw9)
 
 
 
