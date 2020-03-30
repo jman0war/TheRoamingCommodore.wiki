@@ -132,7 +132,7 @@ The unit of money is Bronze.
 -------------------
 ### Card Decks ###
 **Cargo**
-* Cargo cards are used in Trading. Each card depicts a destination Dock with a reward. Return used cards to the bottom of the deck.
+* Cargo cards are used in [Trading](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#trading). Each card depicts a destination Dock with a reward. Return used cards to the bottom of the deck.
 * Players start the game with 2 Cargo cards.
 * If during play a player loses all cargo cards, they can only be replaced by traveling past a friendly Dock.
 
