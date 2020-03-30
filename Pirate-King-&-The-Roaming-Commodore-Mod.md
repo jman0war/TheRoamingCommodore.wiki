@@ -1,5 +1,3 @@
-## Pirate King & The Roaming Commodore Mod ##
----------
 ### About Pirate King ###
 * Pirate King is a board game released in 2006. In the game players own and crew Pirate Ships that sail around the Caribbean trading cargo, engaging in combat, purchasing and upgrading Docks.
 The game employs a territory-capturing mechanic similar to Monopoly.
@@ -8,7 +6,7 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 * It features a new game board/map that removes some Spaces and other changes to simplify and speed-up gameplay.
 * This wiki presumes you already own a copy of Pirate King.
 * This wiki contains downloadable resources necessary for **The Roaming Commodore Mod**.
-* Here's a picture of a game in progress  ![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none).
+* Here's a picture of a game in progress:  ![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none).
 -----------
 ### Things you'll need from the Pirate King box: ###
 1. **Ships** x 4
