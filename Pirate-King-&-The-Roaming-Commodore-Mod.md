@@ -32,7 +32,7 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 9. **Scorecard**
 10. **Dock Upgrade Tiles** (not all of them)
     * You’ll need 3 types of Upgrade Tiles that will represent fortification levels:  _Settlement, Fort, Castle_
-   * Alternatively you can make your own _Settlement, Fort, Castle_ Upgrade Tiles.
+    * Alternatively you can make your own _Settlement, Fort, Castle_ Upgrade Tiles.
  -----------
 ### Additional things you’ll need for this mod: ###
 1. **Modified Game Board/Map** – [download it here (30MB)](https://1drv.ms/b/s!An4TIiBt2x9fmQmwyKGpTIhL_EHh?e=LrdRId)
