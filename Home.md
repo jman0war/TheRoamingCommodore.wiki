@@ -82,6 +82,10 @@ The game is best played with 4 people but 2 and 3 player games are possible.
 5. Purchase upgrades for your Docks.
 6. End of turn.
  ----------------------
+### Pirate Ships ###
+* Each player should take the Ship that is associated with their Flags.
+* Ships start out with 2 Crewman and 1 Cannon and will gain crew and cannons as the game progresses.
+* Ships can hold a maximum of 11 Crewman and 4 Cannons. 
 ### Movement ###
 * When it’s your turn place a Sailing Mark 1-3 spaces ahead of your ship. You must follow the lines as drawn and cannot change direction (unless you end your turn on one of the Spaces that allow for turning). 
 * Roll a 12D and consult the “Wind Die” table along the games’s border to determine how the wind has effected your movement.
@@ -216,6 +220,11 @@ The unit of money is Bronze.
    * **Whirlpool**: Apply the normal directional headings associated with this Space.
    * **Buried Treasure**: If Commodore ends turn here the treasure has been discovered and goes to Bank.
    * **Captains Log, Pirate Booty, Mutiny**: no cards drawn, Space is nullified by Commodore.
+### Mutiny ### 
+* If a Player lands on the Mutiny Space it means the crew is disgruntled. A Pirate can suppress the mutiny via a dice roll. 
+* The Pirate (player) rolls three 6D and the other players roll one 6D.
+* If the Pirate's sum of dice is greater than the sum of the players', then the mutiny has been suppressed and nothing happens.
+* If the other players sum is higher, the Pirate has lost and will miss one game turn.
  --------------------
 ### Scenarios ###
 * **Sunk ship**   
