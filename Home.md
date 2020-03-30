@@ -9,9 +9,8 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 * It features a new game board/map that removes some Spaces and other changes to simplify and speed-up gameplay.
 * This wiki presumes you already own a copy of Pirate King.
 * This wiki contains downloadable resources necessary for **The Roaming Commodore Mod**.
-* Here's a picture of a game in progress![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none).
+* Here's a picture of a game in progress  ![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none).
 -----------
-----------
 ### Things you'll need from the Pirate King box: ###
 1. **Ships** x 4
 2. **Sailing Marks** (2 round discs but you can substitute buttons)
@@ -47,7 +46,7 @@ Though I prefer playing with diecast minature ships bought from [this website](h
 4. **Colorful Flags**
    * Modded flags for each Pirate can be [dowloaded here](https://1drv.ms/b/s!An4TIiBt2x9fmQt54ubjbJ79fXd-?e=HQDkTd). Print them on a label sheet, cut them out and stick onto the flags.
 ------------------
-------------------
+
 ## Game Overview ##
 ### Objective ###
 * The goal is to become the “Pirate King” by accumulating enough Victory Points.   Victory Points are awarded by upgrading the Docks you own, similar to upgrading properties in Monoply. 
@@ -72,8 +71,9 @@ The game is best played with 4 people but 2 and 3 player games are possible.
    * Keep these face up next to your chest.
 9. At this point the Commodore Ship is not yet in play so leave it to the side.
 ---------------------
----------------------
+
 ## Game Play ##
+
 ### Turn Sequence ###
 1. When it’s your turn, move your ship, 
 2. Take whatever action occurs on the Space you’ve landed on.
