@@ -204,7 +204,7 @@ The unit of money is Bronze.
  ![TheCommodoreShip](https://na1fug.ch.files.1drv.com/y4m0E6RVLhSYKlxwF2f1r2FW7VhN4-sZwYkHVAoivksh_zz3wnjtt8cCW7LvBlh1yb9uFnkKmnlYK3BLptRQtSxPyPmvCGYfhX1rVs_2kk6CPtCgrVP8pJR1oHylUsm8_BF26MqzpSm0QeH8B6-VhisZf3SZmAj9EAnyC6pdEjKAIxtXZF4Zme_BmYXXF1sBT_TRQZxXOVPyoO4WjPg7wvLGA?width=260&height=235&cropmode=none)
 * The Commodore is a ship that moves around the board and operates like a taxman.
 * Every player may have the opportunity to move the Commodore ship.
-* When a player ends turn on a Commodore Space, they then roll a 12D and move the Commodore ship (Commodore is immune to Wind and placing a Sailing Mark is not necessary - Commodore is able to move up to 12 Spaces).
+* When a player ends turn on a Commodore Space, they then roll a 12D and move the Commodore ship (Commodore is immune to Wind and placing a Sailing Mark is not necessary). Commodore is able to move up to 12 Spaces.
 * It is not possible to battle the Commodore ship.
 * The first player to introduce the Commodore ship to the game chooses his starting location and heading. 
 * Starting locations by order of preference are:
