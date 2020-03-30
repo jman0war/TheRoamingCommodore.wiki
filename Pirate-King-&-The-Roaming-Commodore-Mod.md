@@ -1,6 +1,5 @@
 ## Pirate King & The Roaming Commodore Mod ##
 ---------
--------
 ### About Pirate King ###
 * Pirate King is a board game released in 2006. In the game players own and crew Pirate Ships that sail around the Caribbean trading cargo, engaging in combat, purchasing and upgrading Docks.
 The game employs a territory-capturing mechanic similar to Monopoly.
