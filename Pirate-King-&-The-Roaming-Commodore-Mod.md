@@ -6,7 +6,9 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 * It features a new game board/map that removes some Spaces and other changes to simplify and speed-up gameplay.
 * This wiki presumes you already own a copy of Pirate King.
 * This wiki contains downloadable resources necessary for **The Roaming Commodore Mod**.
-* Here's a picture of a game in progress:  ![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none).
+* Here's a picture of a game in progress:
+
+  ![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none).
 -----------
 ### Things you'll need from the Pirate King box: ###
 1. **Ships** x 4
@@ -47,7 +49,7 @@ Though I prefer playing with diecast minature ships bought from [this website](h
 ## Game Overview ##
 ### Objective ###
 * The goal is to become the “Pirate King” by accumulating enough Victory Points.   Victory Points are awarded by upgrading the Docks you own, similar to upgrading properties in Monoply. 
-However unlike Monoply, as a Pirate you can take-over other players Docks by force-of-arms.
+However unlike Monoply, as a Pirate you can capture other players Docks by force of arms.
 ### Victory Conditions ###
 * The first Pirate to accumulate 16 points wins. Each Dock is worth a defined number of Victory Points.
 -------------
@@ -56,23 +58,24 @@ The game is best played with 4 people but 2 and 3 player games are possible.
 1. Layout the board, place the Cargo, Captain’s Log, Pirate Booty decks somewhere in middle.
 2. Place the black chest (this is the ‘Buried Treasure’ chest) somewhere on the board.
    * Inside the black chest place an Emerald (green gemstone).
-3. Each player gets a brown chest, inside it are their associated flags and starting money (1000 bronze)
+3. Each player takes a brown chest, inside it are their associated flags and starting money (1000 bronze)
    * 1 Ruby, 4 Emeralds, 4 Gold gemstones.
-4. Each player rolls a 12D, the highest roll goes first.
-5. Each player places their ship at one of the following starting Docks. (starting Docks are designated with a yellow band)
+4. Each player takes the Pirate Ship that corresponds with their flags.
+5. Each player rolls a 12D, the highest roll goes first.
+6. Each player places their ship at one of the following starting Docks. (starting Docks are designated with a yellow band)
    * Eleuthera, Santiago, Curacao, San Juan.
    * Note that ships should start facing away from the board center.
-6. Each player places one Flag and a Settlement Tile at their starting Dock.
-7. Each player draws 2 Cargo Cards from the deck.
-8. Each player takes 2 Cannon tiles and 3 Crewmen cards.
+7. Each player places one Flag and a Settlement Tile at their starting Dock.
+8. Each player draws 2 Cargo Cards from the deck.
+9. Each player takes 2 Cannon tiles and 3 Crewmen cards.
    * Keep these face up next to your chest.
-9. At this point the Commodore Ship is not yet in play so leave it to the side.
+10. At this point the Commodore Ship is not yet in play so leave it to the side.
 ---------------------
 
 ## Game Play ##
 
 ### Turn Sequence ###
-1. When it’s your turn, move your ship, 
+1. When it’s your turn, move your ship.
 2. Take whatever action occurs on the Space you’ve landed on.
 3. Turn-in Cargo if applicable.
 4. Fight if you’re going into battle or pay the Docking Fee.
@@ -80,7 +83,7 @@ The game is best played with 4 people but 2 and 3 player games are possible.
 6. End of turn.
  ----------------------
 ### Pirate Ships ###
-* Each player should take the Ship that is associated with their Flags.
+* Each player owns and moves the Pirate Ship associated with their Flags.
 * Ships start out with 3 Crewman and 2 Cannons and will gain crew and cannons as the game progresses.
 * Ships can hold a maximum of 11 Crewman and 4 Cannons. 
 ### Movement ###
@@ -107,7 +110,7 @@ The game is best played with 4 people but 2 and 3 player games are possible.
 |12|=|+3|
 -------------------------
 ### Spaces ###
-Here is a description of the icons on the board and what happens when you end turn there.
+Here is a description of the icons on the board and what occurs when you end your turn on those spaces.
 |Icon|Name|Description|
 |:---:|:---:|:----|
 |![](https://ng2oxa.ch.files.1drv.com/y4mixC-okncE8rHnBORs8ykABZf9yax2P6C_5t7udMiBJRcJ2gxuAbzVTWVQL57gjX9kcGrH3Qj4dR_OAz8klHcc8hzM7Zx8zGSclu99YLWGpNpKXqRRAL81BPwAJgQtKvkkczThIuvs8JYoy16_js271_k56eTpwgpsnun7KX_V-vb07j9unrcNhnOEcqiUMNxlC_-FAhFPjnNm_IoKRGxrg?width=100&height=100&cropmode=none)|Dock|Territory to own. Those that have a yellow band on outside edge are Starting Locations.|
@@ -131,7 +134,7 @@ The unit of money is Bronze.
 **Cargo**
 * Cargo cards are used in Trading. Each card depicts a destination Dock with a reward. Return used cards to the bottom of the deck.
 * Players start the game with 2 Cargo cards.
-* If during play a player looses all cargo cards, they can only be replaced by traveling past a friendly Dock.
+* If during play a player loses all cargo cards, they can only be replaced by traveling past a friendly Dock.
 
 **Captain’s Log**
 * Take a Captain’s Log card only when you end your turn on one of those Spaces.
@@ -149,10 +152,10 @@ The unit of money is Bronze.
 * Dock Cards contain information on each Dock.
 * When capturing a Dock a player takes possession of it’s Dock Card.
 * A Dock can be captured by ending your turn on it if it’s unclaimed.
-* Docks can also be captured by attacking the Dock: more in Combat.
+* Docks can also be captured by attacking the Dock: more in [Combat](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#combat).
 * Each Dock Card contains the following information:
    * **Capture price** – this is the price to capture the Dock if it’s unowned.
-   * **Victory points** – once the Dock is upgraded to a Castle, allocate victory points on the scoreboard. If the Dock is later damaged or taken-over by another player, remove those points from scoreboard.
+   * **Victory points** – once the Dock is upgraded to a Castle, allocate victory points on the scoreboard. If the Dock is later damaged or captured by another player, remove those points from scoreboard.
    * **Upgrade Cost** – the price to upgrade the Dock to the next level of fortification (green text)
    * **Dock Fee** – the rent another player must pay if they end their turn at this Dock – if you own all 3 Docks of the same color the fee is higher.
    * **Crewman and Cannons** – This depicts how many crew and cannons the Dock has at any point in time. The crew/cannon mechanic is explained in Combat. Use a paperclip to keep track of how many crew/cannons are at the Dock.
@@ -192,13 +195,14 @@ The unit of money is Bronze.
    * If the Ship wins the battle they plant their own flag at the Dock and the Dock is set to Settlement level.
    * If the Dock wins the attacking Player’s Ship is sunk.
    * Be sure to adjust the paperclip position on the Dock Card if any crewman were lost during battle.
+   * Remove any Dock Upgrade Tile if the Dock has been knocked down a level of fortification.
 * **Sinking Another Player’s Ship**
    * When two players’ ships engage in combat at sea the result is either sinking a ship, or a player can surrender (should the other agree). The winning player can make demands of crewman, cannons, cargo.
    * Lost crewman, Cannons and Cargo go into Buried Treasure.
 ------------------
 ### The Commodore Ship ###
 * The Commodore is a ship that moves around the board and operates like a taxman.
-* No single player actually takes on the role of the Commodore, rather players all have the opporuntity to sail his ship in their turns.
+* Every player may have the opportunity to move the Commodore ship.
 * When a player ends turn on a Commodore Space, they then roll a 12D and move the Commodore ship (Commodore is immune to Wind and placing a Sailing Mark is not necessary - Commodore is able to move up to 12 Spaces).
 * It is not possible to battle the Commodore ship.
 * The first player to introduce the Commodore ship to the game chooses his starting location and heading. 
@@ -214,11 +218,11 @@ The unit of money is Bronze.
    * Dock is embargoed for all Cargo Trade while the Commodore is present. Players cannot turn in Cargo at that Dock.
    * If there is a Ship at the Dock, penalties apply to both Ship and Dock.
 * Commodore effects on other board Spaces:
-   * **Teleporter**: When Commodore ends on a Teleporter Space, use the Teleporter and choose his directional heading at the other side. This 2nd Teleporter will now be inoperable until the Commodore ship sails on. Other Ships can still Teleport here using the 1st one,   basically finding themselves teleported next to the Commodore ship and be penalized accordingly.
+   * **Teleporter**: When Commodore ends on a Teleporter Space, use the Teleporter and choose his directional heading at the other side. This 2nd Teleporter will now be inoperable until the Commodore ship sails on. Other Ships can still Teleport here using the 1st one and basically find themselves teleported next to the Commodore Ship and be penalized accordingly.
    * **CrossWind**: Should the Commdore end turn here, the next player to move the Commodore will choose his heading.
    * **Whirlpool**: Apply the normal directional headings associated with this Space.
    * **Buried Treasure**: If Commodore ends turn here the treasure has been discovered and goes to Bank.
-   * **Captains Log, Pirate Booty, Mutiny**: no cards drawn, Space is nullified by Commodore.
+   * **Captains Log, Pirate Booty, Mutiny**: Draw no cards, the Space is nullified by Commodore.
 ### Mutiny ### 
 * If a Player lands on the Mutiny Space it means the crew is disgruntled. A Pirate can suppress the mutiny via a dice roll. 
 * The Pirate (player) rolls three 6D and the other players roll one 6D.
@@ -226,7 +230,7 @@ The unit of money is Bronze.
 * If the other players sum is higher, the Pirate has lost and will miss one game turn.
  --------------------
 ### Scenarios ###
-* **Sunk ship**   
+* **Sunken ship**   
    * When a ship has been sunk it’s Crewmen and Cannons go into Buried Treasure.
    * To get back into the game the Player must pay a Bounty of 500 Bronze to the other player.
    * Place their new ship at any friendly Dock and start with 2 Cargo, 3 Crewmen and 2 Cannons.
