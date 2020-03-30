@@ -175,7 +175,7 @@ The unit of money is Bronze.
 * Combat works by rolling a 6D for every cannon.
 * As a rule, it takes 2 Crewmen to fire 1 Cannon.
 * Combat occurs in the following scenarios:
-   * When 2 Players Ships are on a Crosswinds Space combat is mandatory.
+   * When 2 Players Ships are on a CrossWinds Space, combat is mandatory.
    * When a Player ends turn at another players Dock and chooses to not pay the Docking Fee.
    * When 2 Players share the same Space and one decides to attack the other.
 * To commence combat both players roll the requiste number of 6D simultaneously. 
