@@ -159,7 +159,9 @@ The unit of money is Bronze.
    * **Upgrade Cost** – the price to upgrade the Dock to the next level of fortification (green text)
    * **Dock Fee** – the rent another player must pay if they end their turn at this Dock – if you own all 3 Docks of the same color the fee is higher.
    * **Crewman and Cannons** – This depicts how many crew and cannons the Dock has at any point in time. The crew/cannon mechanic is explained in Combat. Use a paperclip to keep track of how many crew/cannons are at the Dock.
-   * When starting out, every Dock has 2 crew and 1 cannon, so put the paperclip in the appropriate place.
+   * When starting out, every Dock has 2 crew and 1 cannon, so put the paperclip in the appropriate place.  
+Here is an example Dock Card with paperclip indicating the Dock has been upgraded to a Fort.
+![Example Dock Card](https://nq1fug.ch.files.1drv.com/y4mP2e_wyojoS2gQVJ9qR90TTf7IJR7QZIBJvxv7QnWHHfVs0GR0-IkTPQuqQAKeedriwmal3o8eBnVaXjRZR_PwrxVfObEQv-WwIpNC9Je6C7_BknUb91WqS2eEmf3vfsXB-zpEuhGs6rhYFxzmuq58ojWMv7QRsPEwR_In3tHhDNYMfuERFf8qeiHxcikDCPXA87-e0XnAjuxeXZwhfcFaQ?width=325&height=460&cropmode=none)
 ---------------------
 ### Dock Upgrading ###
 * There are 3 stages of upgrading the fortification level of Docks – _Settlement, Fort, Castle_.
