@@ -144,7 +144,7 @@ The unit of money is Bronze.
   * Same as Captain’s Log cards.
 ----------------
 ### Trading ###
-* Cargo cards are used in trading. You must either travel past or end turn on the Dock listed on the card to collect the reward. Ending your turn on the destination Dock is rewarded by an additional 100 bronze. At the end of turn, return the used card to the bottom of the deck and take a new one.
+* To trade Cargo and earn money and gain crew, you must either travel past or end turn on the Dock listed on the card to collect the reward. Ending your turn on the destination Dock is rewarded by an additional 100 bronze. At the end of turn, return the used card to the bottom of the deck and take a new one.
 * Once a trade has been completed the player is also rewarded by a choice of taking a Crewman or a Cannon. If the player’s ship is maxed out, then forego this reward.
 * If 2 players end turn on the same Space, they can trade among themselves.
 ------------
