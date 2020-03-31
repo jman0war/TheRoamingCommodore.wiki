@@ -176,7 +176,7 @@ The unit of money is Bronze.
 * After upgrading, place the associated Tile under the Flag.
 * Instead of using the game's Upgrade Tiles I've used some painted wooden pieces to represent Forts and Castles.  
 
-![](https://mg1fug.ch.files.1drv.com/y4moG-zjl65bXjx9jyBxYw2etqQrviV-fAg-8jWu-Qs5WjIFaeNB5orFTlkZ46-bvT9_XPEM702G2n_oEd_Gy0kCMHvmXs-vGZlNMGnzsUDKVouZFNF_WC_H9zPXMMf43mT1M4D6DqzvATD-qbxEArml_yFaaQThR5f8lSqAJ5DPiYFos_tbEyIWhWDApq0Ctj7ygbXCeY6poNgaQB3wUerfw?width=523&height=350&cropmode=none)
+![](https://mg1fug.ch.files.1drv.com/y4moG-zjl65bXjx9jyBxYw2etqQrviV-fAg-8jWu-Qs5WjIFaeNB5orFTlkZ46-bvT9_XPEM702G2n_oEd_Gy0kCMHvmXs-vGZlNMGnzsUDKVouZFNF_WC_H9zPXMMf43mT1M4D6DqzvATD-qbxEArml_yFaaQThR5f8lSqAJ5DPiYFos_tbEyIWhWDApq0Ctj7ygbXCeY6poNgaQB3wUerfw?width=423&height=250&cropmode=none)
 -------------------------
 ### Combat ###
 * Combat works by rolling a 6D for every cannon.
