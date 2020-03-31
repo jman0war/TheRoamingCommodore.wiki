@@ -8,7 +8,7 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 * This wiki contains downloadable resources necessary for **The Roaming Commodore Mod**.
 * Here's a picture of a game in progress:
 
-![Roaming Commodore game](https://oa2oxa.ch.files.1drv.com/y4mmJlm4QoJV9pS2ZsPXGrHHsRgik0Mi2PW8B0yNNw8qJC9FEucYHkAff022sxdcrw1ysQS9vV1YifgmPwL02BXNZbc8436ofWHLmCPO4R8txz_mdn_bSs5FmErIMNMrwD_w-rfyCkhPA89rNUkMUHerMawYcdYH4yJmge9YDckij_MfgM1_w5HqGdwsnQ-jIR9Z_z3cRLXxJ4fvM4H3vQ4mw?width=3264&height=1731&cropmode=none)
+![Roaming Commodore game](https://og3erq.ch.files.1drv.com/y4mzjYyfDEHTpnSLjwGaGws0CiFwdhA3oYR_Sf2G8FGIaKtB7tR3RdFjgMOmQW_O2y1gT9MrMfbbvbxKK6k7q9BlD3hJQJupX1VJxun7O489pZfLuEwUpPe265wsZUI57YQyzEy7_MlqYNdgFbeH2y3YAEIQlGeKCbTEmNnPeNZ1LFhHKE39tPM0gl-Xjmlbfzh1AX7aVVwxi6kuuVdZkwnuA?width=1024&height=543&cropmode=none)
 -----------
 ### Things you'll need from the Pirate King box: ###
 1. **Ships** x 4
@@ -87,6 +87,7 @@ The game is best played with 4 people but 2 and 3 player games are possible.
 6. End of turn.
  ----------------------
 ### Pirate Ships ###
+![PirateShips](https://ow3erq.ch.files.1drv.com/y4mjwQ9ItNGtSohvfVCheFF9eKUoO0VJRc0fsO41ohUlNMTP8Hn0pZun21vOAQs2kBSnJa3smS63PS2xgo0F_NBy1KFS710j0_WFfQh6_AgaI0BL8hW8yCS47CWb2TZxkv0Z3c1t4kqxez1qXr4vvny3diHFf639YPkSsi_mH-jZx-FC0Gh9ClE1zACYFep7fPa9ScMEagguOi1uCPiSh7SMg?width=824&height=166&cropmode=none)
 * Each player owns and moves the Pirate Ship associated with their Flags.
 * Ships start out with 3 Crewman and 2 Cannons and will gain crew and cannons as the game progresses.
 * Ships can hold a maximum of 11 Crewman and 4 Cannons. 
@@ -232,6 +233,7 @@ The unit of money is Bronze.
    * **Buried Treasure**: If Commodore ends turn here the treasure has been discovered and goes to Bank.
    * **Captains Log, Pirate Booty, Mutiny**: Draw no cards, the Space is nullified by Commodore.
 ### Mutiny ### 
+![Mutiny](https://oq3erq.ch.files.1drv.com/y4mHT6tNtvuSn0wzgm2kE9e0me5drRxBCBvS_JQkrinJGZJJydtrH8C8yBTAqlTT92RwGAVgXX2BmYHaKZGRXHAHIV0TVRAG65f31zZ6EAQT2qMeO4LZsFL7pjGTPOwikITmQGqkhWIgVC_VNiM6pBWSRJTMc9AvkcPl0Gsg4bBbsjfC1O1CVIWvQwBJ8kK5u8HtBZMacTwsiRQB6hrRh9P9w?width=156&height=156&cropmode=none)
 * If a Player lands on the Mutiny Space it means the crew is disgruntled. A Pirate can suppress the mutiny via a dice roll. 
 * The Pirate (player) rolls three 6D and the other players roll one 6D.
 * If the Pirate's sum of dice is greater than the sum of the players', then the mutiny has been suppressed and nothing happens.
