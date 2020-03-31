@@ -32,7 +32,7 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 9. **Scorecard**
 10. **Dock Upgrade Tiles** (not all of them)
     * Choose any of the Dock Upgrade Tiles from the original box to represent the 3 levels of fortification we'll be using in this mod: _Settlement, Fort, Castle_.
-    * Alternatively you can make your own objects to replace these Upgrade Tiles.
+    * Alternatively you can make your own objects to replace the original Upgrade Tiles.
 ![](https://mw1fug.ch.files.1drv.com/y4mQGxfvbUdzDAVm5wvQdTWc1rMlkSZ3K5jz5oONo6iLUW6njH038mgjbY9wZtGfE94cX3J90qKJI0Ua6Cev_mKT-2Bpo1_FjL35V2CZ7ppiZUVum7EDeMroKFv3qoI-1knIYH7De2sUzVDytZ9unZMowxx2BYJIS_iP9Si_MMfmdiUdOVVSpJzsxOpXdWEvCSBsnz8GHpAhY0qiA8bfn3YlQ?width=594&height=319&cropmode=none)
 
 
