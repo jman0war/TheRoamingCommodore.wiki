@@ -31,8 +31,11 @@ The game employs a territory-capturing mechanic similar to Monopoly.
    * 6D x 10, 12D x 1
 9. **Scorecard**
 10. **Dock Upgrade Tiles** (not all of them)
-    * You’ll need 3 types of Upgrade Tiles that will represent fortification levels:  _Settlement, Fort, Castle_
-    * Alternatively you can make your own _Settlement, Fort, Castle_ Upgrade Tiles.
+    * Choose any of the Dock Upgrade Tiles from the original box to represent the 3 levels of fortification we'll be using in this mod: _Settlement, Fort, Castle_.
+    * Alternatively you can make your own objects to replace these Upgrade Tiles.
+![](https://mw1fug.ch.files.1drv.com/y4mQGxfvbUdzDAVm5wvQdTWc1rMlkSZ3K5jz5oONo6iLUW6njH038mgjbY9wZtGfE94cX3J90qKJI0Ua6Cev_mKT-2Bpo1_FjL35V2CZ7ppiZUVum7EDeMroKFv3qoI-1knIYH7De2sUzVDytZ9unZMowxx2BYJIS_iP9Si_MMfmdiUdOVVSpJzsxOpXdWEvCSBsnz8GHpAhY0qiA8bfn3YlQ?width=594&height=319&cropmode=none)
+
+
  -----------
 ### Additional things you’ll need for this mod: ###
 1. **Modified Game Board/Map** – [download it here (30MB)](https://1drv.ms/b/s!An4TIiBt2x9fmQmwyKGpTIhL_EHh?e=LrdRId)
@@ -171,6 +174,8 @@ The unit of money is Bronze.
 * Only 1 upgrade can be done on a each Dock per turn. You can upgrade all your Docks on the same turn, but those upgrades can go up only one level of fortification at a time.
 * It is not necessary to own all of the Docks of the same color in order to upgrade them.
 * After upgrading, place the associated Tile under the Flag.
+* Instead of using the game's Upgrade Tiles I've used some painted wooden pieces to represent Forts and Castles.
+![](https://mg1fug.ch.files.1drv.com/y4moG-zjl65bXjx9jyBxYw2etqQrviV-fAg-8jWu-Qs5WjIFaeNB5orFTlkZ46-bvT9_XPEM702G2n_oEd_Gy0kCMHvmXs-vGZlNMGnzsUDKVouZFNF_WC_H9zPXMMf43mT1M4D6DqzvATD-qbxEArml_yFaaQThR5f8lSqAJ5DPiYFos_tbEyIWhWDApq0Ctj7ygbXCeY6poNgaQB3wUerfw?width=523&height=350&cropmode=none)
 -------------------------
 ### Combat ###
 * Combat works by rolling a 6D for every cannon.
@@ -190,7 +195,7 @@ The unit of money is Bronze.
    * Ship Crewmen lost in battle go into Buried Treasure. They can be replaced via turning in Cargo.
    * Loss of Crewmen on the Dock is permanent (they don’t go into Buried Treasure).
 * **Unused Cannons**
-   * If a player doesn’t have enough Crewman to fire one or more cannons, turn the Cannon Tile to the grayed-out side. Only roll a 6D for every cannon that is active.
+   * If a player doesn’t have enough Crewman to fire one or more cannons, flip the Cannon Tile to the grayed-out side. Only roll a 6D for every cannon that is active.
 * **Capturing Another Player’s Dock**
    * When landing on another player’s Dock you can choose to fight rather than pay the Dock Fee.
    * If the Ship wins the battle they plant their own flag at the Dock and the Dock is set to Settlement level.
