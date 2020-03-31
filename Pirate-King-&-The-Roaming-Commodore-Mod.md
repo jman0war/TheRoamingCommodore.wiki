@@ -17,7 +17,8 @@
 [Links & Resources](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#links--resources)  
 
 ### About Pirate King ###
-* Pirate King is a board game released in 2006. In the game players own and crew Pirate Ships that sail around the Caribbean trading cargo, engaging in combat, purchasing and upgrading Docks.
+* Pirate King is a board game released in 2006 By Temple Games, Inc.  
+In the game players own and crew Pirate Ships that sail around the Caribbean trading cargo, engaging in combat, purchasing and upgrading Docks.
 The game employs a territory-capturing mechanic similar to Monopoly.
 ### About The Roaming Commodore mod ###
 * This modification to Pirate King adds a dymanic and stategic element to gameplay by making the antagonist, _The Commodore_ a moveable ship that sails around the Caribbean chasing Pirates, commandeering their cargo and embargoing their Docks.
