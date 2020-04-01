@@ -12,7 +12,6 @@
 [Trading](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#trading)  
 [Combat](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#combat)  
 [The Commodore](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#the-commodore-ship)  
-[Mutiny](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#mutiny)  
 [Scenarios](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#scenarios)  
 [Links & Resources](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#links--resources)  
 
