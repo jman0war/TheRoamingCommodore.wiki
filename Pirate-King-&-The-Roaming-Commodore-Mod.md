@@ -1,3 +1,5 @@
+![Roaming Commodore game](https://og3erq.ch.files.1drv.com/y4mzjYyfDEHTpnSLjwGaGws0CiFwdhA3oYR_Sf2G8FGIaKtB7tR3RdFjgMOmQW_O2y1gT9MrMfbbvbxKK6k7q9BlD3hJQJupX1VJxun7O489pZfLuEwUpPe265wsZUI57YQyzEy7_MlqYNdgFbeH2y3YAEIQlGeKCbTEmNnPeNZ1LFhHKE39tPM0gl-Xjmlbfzh1AX7aVVwxi6kuuVdZkwnuA?width=1024&height=543&cropmode=none)
+
 ### **Contents** ### 
 [About](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#about-the-roaming-commodore-mod)  
 [Game Overview](https://github.com/jman0war/TheRoamingCommodore/wiki/Pirate-King-&-The-Roaming-Commodore-Mod#game-overview)  
@@ -23,10 +25,9 @@ The game employs a territory-capturing mechanic similar to Monopoly.
 * This modification to Pirate King adds a dymanic and stategic element to gameplay by making the antagonist, _The Commodore_ a moveable ship that sails around the Caribbean chasing Pirates, commandeering their cargo and embargoing their Docks.
 * It features a new game board/map that removes some Spaces and other changes to simplify and speed-up gameplay.
 * This wiki presumes you already own a copy of Pirate King.
-* This wiki contains downloadable resources necessary for **The Roaming Commodore Mod**.
-* Here's a picture of a game in progress:
+* This wiki contains downloadable resources necessary for **The Roaming Commodore Mod**
 
-![Roaming Commodore game](https://og3erq.ch.files.1drv.com/y4mzjYyfDEHTpnSLjwGaGws0CiFwdhA3oYR_Sf2G8FGIaKtB7tR3RdFjgMOmQW_O2y1gT9MrMfbbvbxKK6k7q9BlD3hJQJupX1VJxun7O489pZfLuEwUpPe265wsZUI57YQyzEy7_MlqYNdgFbeH2y3YAEIQlGeKCbTEmNnPeNZ1LFhHKE39tPM0gl-Xjmlbfzh1AX7aVVwxi6kuuVdZkwnuA?width=1024&height=543&cropmode=none)
+
 -----------
 ### Things you'll need from the Pirate King box: ###
 1. **Ships** x 4
